@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: "StorGenius - Premium Watches",
   description: "Discover exceptional timepieces at StorGenius. Luxury watches for the modern gentleman.",
   keywords: ["watches", "luxury", "timepieces", "premium", "StorGenius"],
-    generator: 'v0.app'
+  generator: 'storDevgenius'
 }
 
 export default function RootLayout({
