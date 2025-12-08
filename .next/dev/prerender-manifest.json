@@ -1,11 +1,1 @@
-{
-  "version": 4,
-  "routes": {},
-  "dynamicRoutes": {},
-  "notFoundRoutes": [],
-  "preview": {
-    "previewModeId": "2a86bed3589a72050c4edaa3760be079",
-    "previewModeSigningKey": "05d99d79c77199382f74eb916f4cead508ea61179d9f0109107a1a19d332402f",
-    "previewModeEncryptionKey": "b287b7d1ad2b2ff374b090a8dfc99fdf8879acb05e9170412c3d7519ffd59173"
-  }
-}
+{"version":4,"routes":{"/products/rolex-submariner-gold":{},"/products/omega-seamaster-blue":{},"/products/tag-heuer-carrera":{},"/products/patek-philippe-nautilus":{},"/products/audemars-royal-oak":{},"/products/breitling-navitimer":{},"/products/cartier-santos":{},"/products/iwc-portugieser":{}},"dynamicRoutes":{"/products/[slug]":{"dataRoute":null,"dataRouteRegex":null,"fallback":null,"fallbackRevalidate":false,"fallbackSourceRoute":"/products/[slug]","routeRegex":"^\\/products\\/([^/]+?)(?:\\/)?$","allowHeader":[]}},"notFoundRoutes":[],"preview":{"previewModeId":"2a86bed3589a72050c4edaa3760be079","previewModeSigningKey":"05d99d79c77199382f74eb916f4cead508ea61179d9f0109107a1a19d332402f","previewModeEncryptionKey":"b287b7d1ad2b2ff374b090a8dfc99fdf8879acb05e9170412c3d7519ffd59173"}}
