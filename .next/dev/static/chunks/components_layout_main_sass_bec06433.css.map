@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///C:/C-MAIN/storDevgenius/components/layout/main.sass"],"sourcesContent":["#logo\r\n    border: 1px solid #9aa0eeaf\r\n    border-radius: 200px\r\n    width: 40px\r\n    height: 40px\r\n"],"names":[],"mappings":"AAAA"}}]
+}

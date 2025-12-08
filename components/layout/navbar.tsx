@@ -5,7 +5,7 @@ import { useCart } from "@/context/cart-context"
 import { ShoppingBag, Menu, X, Watch, Search } from "lucide-react"
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
-
+import './main.sass'
 export function Navbar() {
   const { itemCount } = useCart()
   const [isOpen, setIsOpen] = useState(false)
@@ -17,7 +17,8 @@ export function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
             <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
-              <Watch className="w-5 h-5 text-primary-foreground" />
+              {/* <Watch className="w-5 h-5 text-primary-foreground" /> */}
+              <img id="logo" src="/logo.png" alt="logo" />
             </div>
             <span className="text-xl font-bold bg-gradient-to-r from-foreground to-primary bg-clip-text text-transparent">
               StorGenius
